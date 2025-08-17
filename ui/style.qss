@@ -1,0 +1,64 @@
+# ui/style.qss - простая современная тёмная тема для MirrorScan
+/* Базовая цветовая схема */
+* {
+    font-family: "Segoe UI", "Helvetica", "Arial";
+    font-size: 10.5pt;
+    color: #E0E0E0;
+}
+
+QMainWindow {
+    background-color: #1E1E1E;
+}
+
+QToolBar, QMenuBar {
+    background-color: #2D2D30;
+    border-bottom: 1px solid #3C3C3C;
+}
+
+QMenuBar::item:selected, QMenu::item:selected {
+    background-color: #3C3C3C;
+}
+
+QPushButton {
+    background-color: #2D2D30;
+    border: 1px solid #3C3C3C;
+    border-radius: 4px;
+    padding: 4px 8px;
+}
+
+QPushButton:hover {
+    background-color: #3C3C3C;
+}
+
+QPushButton:pressed {
+    background-color: #007ACC;
+}
+
+QLabel#titleLabel {
+    font-size: 14pt;
+    font-weight: bold;
+    color: #FFFFFF;
+}
+
+QLineEdit, QComboBox, QSpinBox, QDoubleSpinBox {
+    background-color: #252526;
+    border: 1px solid #3C3C3C;
+    border-radius: 3px;
+    padding: 2px 4px;
+}
+
+QProgressBar {
+    background-color: #2D2D30;
+    border: 1px solid #3C3C3C;
+    border-radius: 3px;
+    text-align: center;
+}
+
+QProgressBar::chunk {
+    background-color: #007ACC;
+}
+
+QStatusBar {
+    background: #2D2D30;
+    border-top: 1px solid #3C3C3C;
+}
